@@ -1,6 +1,6 @@
-# toolTip for Windows
+# toolTip
 
-입력 언어 배지, 화면 캡처, 화면 글자 복사, 번역을 한 번에 하는 Windows 10·11용 작은 도구예요.
+입력 언어 배지, 화면 캡처, 화면 글자 복사, 번역, 화면 녹화를 한 번에 하는 작은 도구예요. Windows 10·11과 macOS 26 이상에서 써요.
 
 이 저장소는 **배포 전용**이에요. 실행 파일은 [Releases](https://github.com/astheboy/toolTip-releases/releases/latest)에서 받아요.
 
@@ -11,7 +11,9 @@
 📖 **[스크린샷으로 보는 소개 가이드](https://claude.ai/artifact/5mKWakNrhuHhDqHEf41Sis)**
 
 
-## 설치
+**Mac**: [toolTip for Mac v1.0.0 내려받기 (toolTip-mac.zip)](https://github.com/astheboy/toolTip-releases/releases/download/mac-v1.0.0/toolTip-mac.zip) — 설치 방법은 아래 [Mac에서 쓰기](#mac에서-쓰기)를 보세요.
+
+## 설치 (Windows)
 
 1. `toolTip-win-x64.zip`의 압축을 풀고, `toolTip.exe`를 계속 둘 폴더로 옮겨요(예: `문서\toolTip`).
    - .NET 등을 따로 설치할 필요가 없어요. 관리자 권한도 필요 없어요.
@@ -59,6 +61,17 @@ v1.2.0부터는 toolTip이 켜질 때와 하루에 한 번 새 버전을 확인�
 - 보안 프로그램이 toolTip을 막으면 예외로 등록해 주세요(키보드·마우스 입력을 감지하는 프로그램이라 의심받을 수 있어요).
 - 시작 메뉴에서 실행 창(Win+R)을 열고 `"toolTip.exe가 있는 경로" --diagnose`를 실행하면 진단 보고서가 열려요. 보고서와 `%APPDATA%\toolTip\error.log` 파일을 보내 주시면 원인을 찾기 쉬워요.
 - 완전히 지우려면 메뉴에서 자동 실행을 끄고 종료한 뒤, `toolTip.exe`와 `%APPDATA%\toolTip` 폴더를 지워요. DeepL 키는 제어판 → 자격 증명 관리자 → Windows 자격 증명 → `toolTip/deepl-api-key`에서 지워요.
+
+## Mac에서 쓰기
+
+macOS 26 이상, Apple 실리콘 · 인텔 Mac 모두 돼요. Mac 버전은 `mac-`으로 시작하는 [릴리스](https://github.com/astheboy/toolTip-releases/releases)로 올라와요.
+
+1. `toolTip-mac.zip`을 받아 압축을 풀고, `toolTip.app`을 **응용 프로그램** 폴더로 옮겨요.
+2. `toolTip.app`을 열어요. **"확인할 수 없음" 경고가 뜨면** → **완료**를 누르고, **시스템 설정 → 개인정보 보호 및 보안** 맨 아래의 **그래도 열기**를 눌러요. Apple 공증을 받지 않은 앱이라 처음 한 번 뜨는 경고예요.
+3. 안내 창을 따라 **손쉬운 사용**과 **화면 기록** 권한을 켜고 toolTip을 다시 실행해요.
+4. 메뉴 막대 toolTip 메뉴에서 **로그인 시 자동 실행**을 켜 두세요.
+
+쓰는 법은 Windows와 같아요. **Control+Option**을 누른 채 드래그하면 메뉴(`1`–`6`)가 뜨고, 전체 화면 녹화는 `⌃⌥⇧R`이에요. 번역은 기본으로 Mac 내장 번역을 쓰고, DeepL 키를 넣으면 DeepL로 바꿔요. 드래그할 때 커서가 **+** 모양으로 바뀌는 것만 Mac에는 없어요. 새 버전은 자동으로 알려 주지 않으니 이 페이지에서 확인해 주세요.
 
 ## 문의
 
